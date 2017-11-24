@@ -1,1 +1,0 @@
-<a href="http://steamsignature.com"><img src="https://steamsignature.com/status/default/76561198142513329.png" alt=""/></a><a href="steam://friends/add/76561198142513329"><img src="http://steamsignature.com/AddFriend.png" alt="Add Friend"/></a>
